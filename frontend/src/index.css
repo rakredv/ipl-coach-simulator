@@ -1,0 +1,145 @@
+/* IPL Coach Simulator - Global Styles */
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Exo+2:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --ipl-orange: #FF6B00;
+  --ipl-gold: #FFD700;
+  --ipl-dark: #0a0e1a;
+  --ipl-darker: #060910;
+  --ipl-surface: #111827;
+  --ipl-card: #1a2235;
+  --ipl-border: #2a3a55;
+  --ipl-green: #00C851;
+  --ipl-blue: #2979FF;
+  --ipl-red: #FF3D00;
+  --ipl-text: #e8edf5;
+  --ipl-muted: #6b7a9a;
+  --pitch-green: #2d7a3a;
+  --pitch-light: #3a9e4a;
+  --infield-color: rgba(45,122,58,0.4);
+  --outfield-color: rgba(30,80,38,0.6);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Exo 2', sans-serif;
+  background: var(--ipl-darker);
+  color: var(--ipl-text);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+h1, h2, h3 {
+  font-family: 'Rajdhani', sans-serif;
+  letter-spacing: 1px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--ipl-dark); }
+::-webkit-scrollbar-thumb { background: var(--ipl-border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--ipl-orange); }
+
+/* Glow Effects */
+.glow-orange { box-shadow: 0 0 20px rgba(255,107,0,0.4); }
+.glow-gold { box-shadow: 0 0 20px rgba(255,215,0,0.4); }
+.glow-green { box-shadow: 0 0 20px rgba(0,200,81,0.4); }
+
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(135deg, var(--ipl-orange), #ff8c00);
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-transform: uppercase;
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255,107,0,0.5);
+}
+.btn-secondary {
+  background: transparent;
+  color: var(--ipl-orange);
+  border: 1.5px solid var(--ipl-orange);
+  padding: 9px 20px;
+  border-radius: 8px;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.btn-secondary:hover {
+  background: rgba(255,107,0,0.15);
+  transform: translateY(-1px);
+}
+
+/* Card */
+.card {
+  background: var(--ipl-card);
+  border: 1px solid var(--ipl-border);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+/* Badge */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  background: rgba(255,107,0,0.15);
+  border: 1px solid rgba(255,107,0,0.4);
+  color: var(--ipl-orange);
+}
+
+/* Animate pulse */
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+.pulse { animation: pulse 2s infinite; }
+
+/* Animate glow */
+@keyframes glowAnim {
+  0% { box-shadow: 0 0 5px rgba(255,107,0,0.2); }
+  50% { box-shadow: 0 0 25px rgba(255,107,0,0.6); }
+  100% { box-shadow: 0 0 5px rgba(255,107,0,0.2); }
+}
+.glow-anim { animation: glowAnim 2s infinite; }
+
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-60px); opacity: 0; }
+}
+.float-up { animation: floatUp 1s ease-out forwards; }
+
+@keyframes slideIn {
+  from { transform: translateX(-30px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+.slide-in { animation: slideIn 0.4s ease-out; }
+
+@keyframes scoreReveal {
+  0% { transform: scale(0.5) rotate(-10deg); opacity: 0; }
+  60% { transform: scale(1.2) rotate(3deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+.score-reveal { animation: scoreReveal 0.6s cubic-bezier(0.34,1.56,0.64,1) forwards; }

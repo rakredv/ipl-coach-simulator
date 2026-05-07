@@ -1,0 +1,59 @@
+{
+  "matches": [
+    {
+      "match_id": "IPL2024_M1",
+      "title": "CSK vs MI - Final 2024",
+      "teams": {"batting": "MI", "fielding": "CSK"},
+      "venue": "Wankhede Stadium, Mumbai",
+      "overs_data": [
+        {
+          "over": 1,
+          "bowler": "Deepak Chahar",
+          "batsmen": ["Rohit Sharma", "Ishan Kishan"],
+          "field_placement": {
+            "positions": [
+              {"id": "p1", "name": "Fine Leg", "x": 25, "y": 85, "player": "Pathirana"},
+              {"id": "p2", "name": "Third Man", "x": 75, "y": 85, "player": "Jadeja"},
+              {"id": "p3", "name": "Cover", "x": 75, "y": 45, "player": "Conway"},
+              {"id": "p4", "name": "Mid-off", "x": 58, "y": 38, "player": "Gaikwad"},
+              {"id": "p5", "name": "Mid-on", "x": 42, "y": 38, "player": "Rayudu"},
+              {"id": "p6", "name": "Square Leg", "x": 18, "y": 60, "player": "Moeen Ali"},
+              {"id": "p7", "name": "Deep Mid-wicket", "x": 15, "y": 25, "player": "Simarjeet"},
+              {"id": "p8", "name": "Point", "x": 82, "y": 60, "player": "Du Plessis"},
+              {"id": "p9", "name": "First Slip", "x": 58, "y": 68, "player": "Dhoni"},
+              {"id": "p10", "name": "Silly Mid-on", "x": 45, "y": 45, "player": "Mitchell"}
+            ]
+          },
+          "actual_captain_field": {
+            "positions": [
+              {"id": "p1", "name": "Fine Leg", "x": 25, "y": 85, "player": "Pathirana"},
+              {"id": "p2", "name": "Third Man", "x": 75, "y": 85, "player": "Jadeja"},
+              {"id": "p3", "name": "Cover", "x": 75, "y": 45, "player": "Conway"},
+              {"id": "p4", "name": "Mid-off", "x": 58, "y": 38, "player": "Gaikwad"},
+              {"id": "p5", "name": "Mid-on", "x": 42, "y": 38, "player": "Rayudu"},
+              {"id": "p6", "name": "Square Leg", "x": 18, "y": 60, "player": "Moeen Ali"},
+              {"id": "p7", "name": "Long-on", "x": 45, "y": 8, "player": "Simarjeet"},
+              {"id": "p8", "name": "Long-off", "x": 55, "y": 8, "player": "Du Plessis"},
+              {"id": "p9", "name": "First Slip", "x": 58, "y": 68, "player": "Dhoni"},
+              {"id": "p10", "name": "Gully", "x": 72, "y": 64, "player": "Mitchell"}
+            ]
+          },
+          "runs": 8,
+          "wickets": 0,
+          "score_at_start": "0/0",
+          "score_at_end": "8/0"
+        }
+      ],
+      "final_score": {"MI": "182/5", "CSK": "175/8"},
+      "result": "MI won by 7 runs"
+    }
+  ],
+  "field_positions": [],
+  "bowlers_info": {
+    "Deepak Chahar": {"type": "Medium-pace", "speciality": "Swing bowling", "economy": 7.2, "wickets_2024": 18},
+    "Matheesha Pathirana": {"type": "Fast", "speciality": "Yorkers, death bowling", "economy": 8.1, "wickets_2024": 22},
+    "Ravindra Jadeja": {"type": "Left-arm spin", "speciality": "Economy, variations", "economy": 6.8, "wickets_2024": 15},
+    "Mitchell Starc": {"type": "Fast-left arm", "speciality": "Swing, yorkers", "economy": 9.2, "wickets_2024": 17},
+    "Sunil Narine": {"type": "Off-spin", "speciality": "Mystery spin, powerplay", "economy": 6.5, "wickets_2024": 20}
+  }
+}
